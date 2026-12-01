@@ -36,6 +36,7 @@
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
  ## OUTPUT
+<img width="1280" height="899" alt="Ex 1 2" src="https://github.com/user-attachments/assets/ab9bf978-9d33-4b3f-9677-23508fd925f5" />
  
  
  ## RESULT
